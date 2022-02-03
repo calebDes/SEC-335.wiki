@@ -11,3 +11,6 @@ Welcome to the SEC-335 wiki!
 * [[journel]]
 
 ***
+* [[lab 2.1]]
+
+***
