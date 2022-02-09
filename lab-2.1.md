@@ -1,0 +1,1 @@
+* I used grep, cut, and Nmap commands to achieve what the assignment asked how I figured out the commands was by looking up online guides. 
