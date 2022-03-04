@@ -14,6 +14,9 @@ Welcome to the SEC-335 wiki!
 * [[lab 2.1]]
 
 ***
+* [[dns enumeration]]
+
+***
 * [[lab 5.1]]
 
 ***
