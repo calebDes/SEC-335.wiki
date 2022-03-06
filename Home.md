@@ -20,3 +20,6 @@ Welcome to the SEC-335 wiki!
 * [[lab 5.1]]
 
 ***
+* [[password guessing]]
+
+***
