@@ -23,3 +23,6 @@ Welcome to the SEC-335 wiki!
 * [[password guessing]]
 
 ***
+* [[6.1]]
+
+***
